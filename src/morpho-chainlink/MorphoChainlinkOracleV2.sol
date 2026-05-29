@@ -142,7 +142,8 @@ contract MorphoChainlinkOracleV2 is IMorphoChainlinkOracleV2 {
                 - baseTokenDecimals
                 - baseFeed1.getDecimals()
                 - baseFeed2.getDecimals()) * quoteVaultConversionSample / baseVaultConversionSample;
-    }
+        require(SCALE_FACTOR != 0, "scale factor is zero");
+       }
 
     /* PRICE */
 
